@@ -139,5 +139,12 @@
       },
       extensions = ["wit"],
     },
+    slang = {
+      extensions = ["slang"],
+      grammar.source.git = {
+        git = "https://github.com/tree-sitter-grammars/tree-sitter-slang",
+        rev = "5b0adf65710c3a7c265f0451ed6b4789410cbe63",
+      },
+    },
   },
 }

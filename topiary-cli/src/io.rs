@@ -371,6 +371,9 @@ where
         #[cfg(feature = "wit")]
         "wit" => Ok(topiary_queries::wit().into()),
 
+        #[cfg(feature = "slang")]
+        "slang" => Ok(topiary_queries::slang().into()),
+
         name => Err(TopiaryError::Bin(
             format!("The specified language is unsupported: {name}"),
             Some(CLIError::UnsupportedLanguage(name.to_string())),
